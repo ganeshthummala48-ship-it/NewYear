@@ -15,7 +15,7 @@ import {
 import { DEFAULT_TIMELINE_MEMORIES } from '../data/content';
 import { LotusDivider, PeacockFeatherIcon } from './KrishnaMotifs';
 
-const STORAGE_KEY = 'shouri_ganesh_memories_2027_v3';
+const STORAGE_KEY = 'shouri_ganesh_memories_2027_v4';
 
 const ACCENTS = {
   gold: { glow: 'rgba(244, 207, 123, 0.42)', border: 'rgba(244, 207, 123, 0.4)', grad: 'linear-gradient(135deg, rgba(46, 30, 16, 0.8), rgba(22, 12, 42, 0.9))' },

@@ -5,7 +5,7 @@
 
 import firstConversationImg from '../assets/first-conversation.jpg';
 import memoryFirstMeetImg from '../assets/memory-00-first-meet.jpg';
-import memoryFrienduImg from '../assets/memory-01-friendu.jpg';
+import memoryTogetherImg from '../assets/memory-01-together.jpg';
 import memoryFriendsNightImg from '../assets/memory-02-friends-night.jpg';
 import memoryBirthdayHeartImg from '../assets/memory-03-birthday-heart.jpg';
 import memoryCafeCloseImg from '../assets/memory-04-cafe-close.jpg';
@@ -169,16 +169,16 @@ export const DEFAULT_TIMELINE_MEMORIES = [
   {
     id: 'friendu-beginning',
     chapter: 'Chapter III',
-    date: '#Friendu 🧿💖',
+    date: 'Always Together ❤️',
     title: 'When Strangers Became Us',
     description:
-      'Slowly, effortlessly, the girl who once felt like a stranger became my closest comfort — #Friendu. Sitting side by side, laughing quietly, holding onto a feeling that felt unexpectedly safe, warm, and meant to be.',
-    caption: '#Friendu 🧿 · Where comfort began',
-    photo: memoryFrienduImg,
+      'Slowly, effortlessly, the girl who once felt like a stranger became my closest person — the one I look at and feel calm, proud, and endlessly grateful for. Holding you close in moments like this feels like my whole world came home.',
+    caption: 'Looking at you, feeling at home',
+    photo: memoryTogetherImg,
     photoFit: 'contain',
-    photoPosition: 50,
-    aspectRatio: '4 / 4.4',
-    maxHeight: 490,
+    photoPosition: 22,
+    aspectRatio: '4 / 4.8',
+    maxHeight: 530,
     icon: 'sparkles',
     accent: 'gold',
   },

@@ -5,7 +5,7 @@ import { Sparkles, ChevronDown } from 'lucide-react';
 import morPankhEmblem from '../assets/mor-pankh-emblem.jpg';
 import { PeacockFeatherIcon } from './KrishnaMotifs';
 
-export default function OpeningExperience({ opened, onOpen }) {
+export default function OpeningExperience({ opened, onOpen, onStartSong }) {
   const canvasRef = useRef(null);
   const veilRef = useRef(null);
   const contentRef = useRef(null);
@@ -148,6 +148,12 @@ export default function OpeningExperience({ opened, onOpen }) {
   }, []);
 
   const handleOpenClick = () => {
+    // Start the song SYNCHRONOUSLY inside the user click/tap gesture so mobile Safari,
+    // Android Chrome, and strict desktop browsers never block autoplay — loops until she pauses it.
+    if (onStartSong) {
+      onStartSong();
+    }
+
     if (bursting) return;
     setBursting(true);
 

@@ -115,7 +115,7 @@ function BloomingRoseSvg({ colorKey, bloomed }) {
   );
 }
 
-export default function LoveGardenSection({ isMusicPlaying, onToggleMusic }) {
+export default function LoveGardenSection({ isMusicPlaying, onToggleMusic, trackMode = 'song' }) {
   const [bloomedIds, setBloomedIds] = useState([]);
   const [selectedRose, setSelectedRose] = useState(null);
   const [lotusRevealed, setLotusRevealed] = useState(false);
@@ -309,7 +309,11 @@ export default function LoveGardenSection({ isMusicPlaying, onToggleMusic }) {
               onClick={onToggleMusic}
             >
               <Music size={15} />
-              <span>{isMusicPlaying ? 'Pause Bansuri' : 'Play Garden Bansuri'}</span>
+              <span>
+                {isMusicPlaying
+                  ? `Pause ${trackMode === 'song' ? 'Our Song' : 'Bansuri'}`
+                  : `Play ${trackMode === 'song' ? 'Our Song' : 'Garden Bansuri'}`}
+              </span>
               {isMusicPlaying ? <Pause size={13} /> : <Play size={13} />}
             </button>
 
