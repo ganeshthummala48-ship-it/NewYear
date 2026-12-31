@@ -1,0 +1,303 @@
+/* Purposeful, poetic CSS keyframes for petals, fireflies, butterflies, halos, and particles */
+
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-14px) rotate(2deg);
+  }
+}
+
+@keyframes floatFeather {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(-6deg);
+  }
+  33% {
+    transform: translate3d(10px, -16px, 0) rotate(2deg);
+  }
+  66% {
+    transform: translate3d(-8px, -8px, 0) rotate(-3deg);
+  }
+  100% {
+    transform: translate3d(0, 0, 0) rotate(-6deg);
+  }
+}
+
+@keyframes petalFall {
+  0% {
+    transform: translate3d(0, -8vh, 0) rotate(0deg) rotateX(0deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.82;
+  }
+  50% {
+    transform: translate3d(var(--sway, 42px), 48vh, 0) rotate(190deg) rotateX(45deg);
+    opacity: 0.72;
+  }
+  88% {
+    opacity: 0.52;
+  }
+  100% {
+    transform: translate3d(calc(var(--sway, 42px) * -0.55), 108vh, 0) rotate(360deg) rotateX(85deg);
+    opacity: 0;
+  }
+}
+
+@keyframes riseStardust {
+  0% {
+    transform: translate3d(0, 0, 0) scale(0.7);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.85;
+  }
+  80% {
+    opacity: 0.45;
+  }
+  100% {
+    transform: translate3d(var(--drift-x, 24px), -140px, 0) scale(1.25);
+    opacity: 0;
+  }
+}
+
+@keyframes haloSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes haloSpinReverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes auraPulse {
+  0%,
+  100% {
+    opacity: 0.5;
+    transform: scale(0.97);
+  }
+  50% {
+    opacity: 0.92;
+    transform: scale(1.04);
+  }
+}
+
+@keyframes twinkleStar {
+  0%,
+  100% {
+    opacity: 0.25;
+    transform: scale(0.85);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.25);
+  }
+}
+
+@keyframes eqPulse {
+  0%,
+  100% {
+    height: 4px;
+  }
+  50% {
+    height: 14px;
+  }
+}
+
+@keyframes shimmerSweep {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+@keyframes fireflyGlow {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(0.75);
+    opacity: 0.2;
+  }
+  30% {
+    transform: translate3d(26px, -22px, 0) scale(1.2);
+    opacity: 0.95;
+  }
+  65% {
+    transform: translate3d(-18px, -42px, 0) scale(0.9);
+    opacity: 0.65;
+  }
+}
+
+@keyframes wingFlapLeft {
+  0%,
+  100% {
+    transform: rotateY(0deg);
+  }
+  50% {
+    transform: rotateY(64deg);
+  }
+}
+
+@keyframes wingFlapRight {
+  0%,
+  100% {
+    transform: rotateY(0deg);
+  }
+  50% {
+    transform: rotateY(-64deg);
+  }
+}
+
+@keyframes butterflyPath1 {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(8deg);
+  }
+  25% {
+    transform: translate3d(180px, -70px, 0) rotate(-10deg);
+  }
+  50% {
+    transform: translate3d(340px, 15px, 0) rotate(12deg);
+  }
+  75% {
+    transform: translate3d(160px, 85px, 0) rotate(-14deg);
+  }
+  100% {
+    transform: translate3d(0, 0, 0) rotate(8deg);
+  }
+}
+
+@keyframes butterflyPath2 {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(-8deg) scale(0.86);
+  }
+  28% {
+    transform: translate3d(-190px, -55px, 0) rotate(14deg) scale(0.92);
+  }
+  62% {
+    transform: translate3d(-320px, 45px, 0) rotate(-12deg) scale(0.82);
+  }
+  100% {
+    transform: translate3d(0, 0, 0) rotate(-8deg) scale(0.86);
+  }
+}
+
+@keyframes diyaFlicker {
+  0%,
+  100% {
+    transform: scaleY(1) scaleX(1);
+    opacity: 0.92;
+  }
+  25% {
+    transform: scaleY(1.12) scaleX(0.94);
+    opacity: 1;
+  }
+  55% {
+    transform: scaleY(0.93) scaleX(1.04);
+    opacity: 0.85;
+  }
+  80% {
+    transform: scaleY(1.08) scaleX(0.96);
+    opacity: 0.98;
+  }
+}
+
+@keyframes diyaDrift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(26px, -6px, 0);
+  }
+}
+
+@keyframes cursorBlink {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes heartFloatUp {
+  0% {
+    transform: translate3d(0, 0, 0) scale(0.45) rotate(var(--rot, -10deg));
+    opacity: 0;
+  }
+  16% {
+    opacity: 0.95;
+  }
+  100% {
+    transform: translate3d(var(--hx, 30px), -110vh, 0) scale(1.15) rotate(calc(var(--rot, -10deg) + 32deg));
+    opacity: 0;
+  }
+}
+
+@keyframes mistDrift {
+  0% {
+    transform: translateX(-4%);
+  }
+  50% {
+    transform: translateX(4%);
+  }
+  100% {
+    transform: translateX(-4%);
+  }
+}
+
+@keyframes sealGlow {
+  0%,
+  100% {
+    box-shadow: 0 6px 24px rgba(184, 50, 90, 0.55), 0 0 18px rgba(244, 207, 123, 0.35);
+  }
+  50% {
+    box-shadow: 0 8px 30px rgba(224, 83, 124, 0.72), 0 0 34px rgba(244, 207, 123, 0.65);
+  }
+}
+
+@keyframes clickRipple {
+  0% {
+    transform: translate(-50%, -50%) scale(0.2);
+    opacity: 0.9;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(2.8);
+    opacity: 0;
+  }
+}
+
+@keyframes sparkleBurst {
+  0% {
+    transform: translate(-50%, -50%) scale(0.4);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(calc(-50% + var(--bx)), calc(-50% + var(--by))) scale(0);
+    opacity: 0;
+  }
+}
+
+@keyframes ribbonGlow {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 0.95;
+  }
+}
